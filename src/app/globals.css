@@ -55,7 +55,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
 form.campos { display: grid; gap: 18px; }
 label { display: grid; gap: 6px; font-weight: 600; }
 label small { font-weight: 400; color: var(--fraco); font-size: 13px; }
-input, textarea, select { font: inherit; width: 100%; border: 1px solid #cfd6e4; border-radius: 10px; padding: 10px 12px; background: #fff; color: var(--tinta); }
+input, textarea, select { font: inherit; font-weight: 400; width: 100%; border: 1px solid #cfd6e4; border-radius: 10px; padding: 10px 12px; background: #fff; color: var(--tinta); }
 textarea { min-height: 84px; resize: vertical; }
 .dois { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; max-height: 330px; overflow-y: auto; padding: 4px; }
